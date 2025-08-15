@@ -1,0 +1,10 @@
+streamlit==1.36.0
+transformers>=4.42.0
+torch>=2.2.0
+accelerate>=0.30.0
+sentencepiece>=0.2.0
+langdetect>=1.0.9
+faster-whisper>=1.0.0
+audio-recorder-streamlit>=0.0.8
+soundfile>=0.12.1
+numpy>=1.26.0
